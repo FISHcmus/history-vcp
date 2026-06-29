@@ -1,0 +1,13 @@
+# Trang 70
+
+giữ vững chính quyền cách mạng.
+
+Ngày 20-10-1946, Chủ tịch Hồ Chí Minh và phái đoàn Việt Nam về đến cảng Hải Phòng an toàn trong không khí đón chào nồng nhiệt của nhân dân, của đồng bào, đồng chí. Chủ tịch Hồ Chí Minh đã viết bài: Công việc khẩn cấp bây giờ, nêu rõ thêm những nhiệm vụ cụ thể và cấp thiết phải làm về mặt quân sự, chính trị và khẳng định vai lãnh đạo của Đảng, của đảng viên cán bộ đối với cuộc kháng chiến kiến quốc và dự đoán đúng về khả năng một cuộc đối đầu quân sự giữa Việt Nam và Pháp. Kịp thời chỉ đạo từng bước chuyển sang tình trạng chiến tranh và chuẩn bị kháng chiến lâu dài; tiếp tục cuộc chiến đấu giam chân địch ở Nam Bộ và trong các thành phố, thị xã ở miền Bắc, khẩn trương tiến hành cuộc tổng di chuyển các cơ quan lãnh đạo của Đảng, Chính phủ, Quốc hội và các ban, bộ, ngành, quân đội, công an và các cơ quan lãnh đạo kháng chiến địa phương ra khỏi thành phố, thị xã; củng cố, xây dựng căn cứ địa, các chiến khu, các ATK (an toàn khu)... Hàng ngàn tấn máy móc, nguyên nhiên vật liệu đã được di chuyển, mua sắm, cất giữ trên các chiến khu, căn cứ địa kháng chiến, nhất là ở các ATK Thái Nguyên, Tuyên Quang, Chiến khu D, Đồng Tháp Mười; hàng vạn nhân dân được động viên, hướng dẫn tản cư khỏi vùng chiến sự. Ở các nơi quân Pháp có thể chiếm đóng, nhân dân thực hiện tiêu thổ kháng chiến với khẩu hiệu “vườn không nhà trống”, “phá hoại để kháng chiến” nhằm ngăn cản bước tiến của địch, hạn chế tiềm năng kinh tế địch, phá kinh tế địch...
+
+Những chủ trương, biện pháp, sách lược và đối sách đúng đắn của Đảng, tinh thần quyết đoán, sáng tạo của Chính phủ và Chủ tịch Hồ Chí Minh trong cuộc đấu tranh chống giặc ngoài, thù trong những năm đầu chính quyền cách mạng non trẻ đã đem lại thắng lợi có ý nghĩa hết sức quan trọng: ngăn chặn bước tiến của đội quân xâm lược Pháp ở Nam Bộ, vạch trần và làm thất bại mọi âm mưu, hoạt động chống phá của các kẻ thù; củng cố, giữ vững và bảo vệ bộ máy chính quyền cách mạng từ Trung ương đến cơ sở và những thành quả của cuộc Cách mạng tháng Tám; tạo thêm thời gian hòa bình, hòa hoãn, tranh thủ xây dựng thực lực, chuẩn bị sẵn sàng cho cuộc kháng chiến lâu dài.
+
+Nêu cao ý chí tự lực, tự cường, quyết tâm bảo vệ nền tự do, độc lập. Triệt để lợi dụng mâu thuẫn trong hàng ngũ địch, thực hành nhân nhượng có nguyên tắc “Dĩ bất biến, ứng vạn biến”. Tăng cường đại đoàn kết dân tộc, dựa vào sự ủng hộ vật chất là chính trị, tinh thần của toàn dân. Phát triển thực lực cách mạng. Đó là những thành công và kinh nghiệm nổi bật của Đảng trong lãnh đạo cách mạng, giai đoạn 1945-1946.
+
+2. Đường lối kháng chiến toàn quốc và quá trình tổ chức thực hiện từ năm 1946 đến năm 1950
+
+Cuộc kháng chiến toàn quốc bùng nổ và đường lối kháng chiến của Đảng

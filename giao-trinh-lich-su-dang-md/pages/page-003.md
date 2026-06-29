@@ -1,0 +1,13 @@
+# Trang 3
+
+Giáo trình bộ môn Lịch sử Đảng Cộng sản Việt Nam dùng trong các trường đại học được biên soạn lần này là sự kế thừa và phát triển các giáo trình đã biên soạn trước đây, phù hợp với yêu cầu đổi mới căn bản, toàn diện giáo dục và đào tạo theo quan điểm của Đảng.
+
+I. Đối tượng nghiên cứu của môn học Lịch sử Đảng Cộng sản Việt Nam
+
+Đối tượng nghiên cứu của khoa học Lịch sử Đảng là sự ra đời, phát triển và hoạt động lãnh đạo của Đảng qua các thời kỳ lịch sử.
+
+1. Trước hết là các sự kiện lịch sử Đảng. Cần phân biệt rõ sự kiện lịch sử Đảng gắn trực tiếp với sự lãnh đạo của Đảng. Phân biệt sự kiện lịch sử Đảng với sự kiện lịch sử dân tộc và lịch sử quân sự trong cùng thời kỳ, thời điểm lịch sử. Môn học lịch sử Đảng Cộng sản Việt Nam nghiên cứu sấu sắc, có hệ thống các sự kiện lịch sử Đảng, hiểu rõ nội dung, tính chất, bản chất của các sự kiện đó gắn liền với sự lãnh đạo của Đảng. Các sự kiện thể hiện quá trình Đảng ra đời, phát triển và lãnh đạo sự nghiệp giải phóng dân tộc, kháng chiến cứu quốc và xây dựng, phát triển đất nước theo con đường xã hội chủ nghĩa, trên các lĩnh vực chính trị, quân sự, kinh tế, xã hội, văn hóa, quốc phòng, an ninh, đối ngoại,…
+
+Sự kiện lịch sử Đảng là hoạt động lãnh đạo, đấu tranh phong phú và oanh liệt của Đảng làm sáng rõ bản chất cách mạng của Đảng với tư cách là một đảng chính trị “là đội tiên phong của giai cấp công nhân, đồng thời là đội tiên phong của nhân dân lao động và của dân tộc Việt Nam, đại biểu trung thành lợi ích của giai cấp công nhân, nhân dân lao động và của dân tộc”. Hệ thống các sự kiện lịch sử Đảng làm rõ thắng lợi, thành tựu của cách mạng, đồng thời cũng thấy rõ những khó khăn, thách thức, hiểu rõ những hy sinh, cống hiến lớn lao của toàn Đảng, toàn dân, toàn quân, sự hy sinh, phấn đấu của các tổ chức lãnh đạo của Đảng từ Trung ương tới cơ sở, của mỗi cán bộ, đảng viên, với những tấm gương tiêu biểu. Các sự kiện phải được tái hiện trên cơ sở tư liệu lịch sử chính xác, trung thực, khách quan.
+
+2. Đảng lãnh đạo cách mạng giải phóng dân tộc, xây dựng và phát triển đất nước bằng Cương lĩnh, đường lối, chủ trương, chính sách lớn. Lịch sử Đảng có đối tượng nghiên cứu là Cương lĩnh, đường lối của Đảng, phải nghiên cứu, làm sáng tỏ nội dung Cương lĩnh, đường lối của Đảng, cơ sở lý luận, thực tiễn và giá trị hiện thực của đường lối trong tiến trình phát triển của cách mạng Việt Nam. Cương lĩnh, đường lối đúng đắn là điều kiện trước hết quyết định thắng lợi của cách mạng. Phải không ngừng bổ sung, phát triển đường lối phù hợp với sự phát triển của lý luận và thực tiễn và yêu cầu của cuộc sống; chống nguy cơ sai lầm về đường lối, nếu sai lầm về đường lối sẽ dẫn tới đổ vỡ, thất bại.

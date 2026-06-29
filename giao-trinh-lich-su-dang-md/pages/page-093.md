@@ -1,0 +1,15 @@
+# Trang 93
+
+Thực hiện Chỉ thị của Bộ Chính trị về tình hình và công tác của các đảng bộ miền Nam, tháng 10-1954, Xứ ủy Nam Bộ được thành lập, do đồng chí Lê Duẩn, Ủy viên Bộ Chính trị làm Bí thư. Từ thực tiễn cuộc đấu tranh cách mạng của nhân dân miền Nam, tháng 8-1956, đồng chí Lê Duẩn đã dự thảo Đề cương đường lối cách mạng Việt Nam ở miền Nam, nêu rõ chế độ thống trị của Mỹ Diệm ở miền Nam là một chế độ độc tài, phát xít, hiếu chiến. Để chống đế quốc Mỹ và tay sai, nhân dân miền Nam chỉ có con đường cứu nước và tự cứu mình là con đường cách mạng. Ngoài con đường cách mạng không có một con đường khác1... Bản Đề cương là một trong những văn kiện quan trọng, góp phần hình thành đường lối cách mạng Việt Nam ở miền Nam của Đảng.
+
+Theo chủ trương chuyển hướng của Đảng, hàng trăm tổ chức quần chúng công khai, trong đó có các ủy ban đấu tranh đòi hòa bình được thành lập ở miền Nam. Phong trào đấu tranh đòi hiệp thương tổng tuyển cử, chống bầu cử lừa bịp, chống cướp đất, đuổi nhà, dồn dân, đòi công ăn việc làm, chống khủng bố, chống sa thải, chống bắt lính... được phát triển mạnh ở cả nông thôn và thành thị với hàng triệu lượt người tham gia.
+
+Để giữ gìn lực lượng và duy trì hoạt động trong điều kiện quân thù khủng bố dã man, các đảng bộ ở miền Nam đã sắp xếp lại tổ chức và rút vào hoạt động bí mật. Nhiều địa phương đã chủ trương “điều” và “lắng”2 cán bộ để bám dân, bám đất lãnh đạo phong trào. Nhiều nơi quần chúng đã lấy vũ khí chôn giấu khi có Hiệp định đình chiến, cướp súng địch, dùng vũ khí tự tạo để tự vệ, chống lại khủng bố, tiêu diệt những tên phản động chỉ điểm, ác ôn. Nhiều khu căn cứ được củng cố lại, nhiều đội vũ trang được thành lập.
+
+Từ năm 1958, kẻ địch càng đẩy mạnh khủng bố dã man, liên tiếp mở các cuộc hành quân càn quét, dồn dân quy mô lớn vào các trại tập trung. Tháng 3-1959, chính quyền Ngô Đình Diệm tuyên bố “đặt miền Nam trong tình trạng chiến tranh”. Với luật 10/59, địch dùng Tòa án quân sự đặc biệt để đưa những người bị bắt ra xét xử và bắn giết tại chỗ. Địch khủng bố những người yêu nước và cách mạng bằng cả súng đạn và máy chém.
+
+Chính sách khủng bố và chiến tranh đó đã làm cho mâu thuẫn giữa đế quốc Mỹ và tay sai với nhân dân miền Nam Việt Nam thêm gay gắt, làm cho tình thế cách mạng chín muồi, dẫn đến bùng nổ các cuộc khởi nghĩa của quần chúng. Đáp ứng yêu cầu đó, tháng 1-1959, Hội nghị Trung ương lần thứ 15 đã ra nghị quyết về cách mạng miền Nam với tinh thần cơ bản là tiếp tục cuộc cách mạng dân tộc dân chủ nhân dân, sử dụng bạo lực cách mạng với hai lực lượng chính trị và vũ trang, kết hợp đấu tranh chính trị với đấu tranh quân sự, tiến tới khởi nghĩa vũ tranh giành chính quyền về tay nhân dân... Nghị quyết 15 đã vạch rõ phương hướng tiến lên cho cách mạng miền Nam, tạo đà cho cuộc
+
+1 Đảng Cộng sản Việt Nam: Văn kiện Đảng Toàn tập, Nxb Chính trị quốc gia, Hà Nội, 2002, tập 17, trang 785, 787.
+
+2 Điều là đưa cán bộ đi hoạt động ở địa phương khác khi đã bị lộ, “lắng” là tạm thời rút vào hoạt động bí mật để bảo toàn lực lượng.

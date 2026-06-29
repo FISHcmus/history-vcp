@@ -1,0 +1,14 @@
+# Trang 114
+
+các thành phần binh chủng kỹ thuật, hợp thành những quả đấm mạnh, có khả năng cơ động cao, hoạt động trên những hướng chủ yếu, nhằm tiêu diệt quân chủ lực của địch. Tuyến đường chiến lược phía Đông Trường Sơn nối liền từ Đường 9 (Quảng Trị) vào đến miền Đông Nam Bộ đã được thông suốt. Một khối lượng lớn vũ khí, phương tiện chiến tranh như xe tăng, xe bọc thép, tên lửa, pháo tầm xa, pháo cao xạ cùng hàng chục vạn tấn vật chất các loại đã được chuyển tới các chiến trường. Hệ thống đường ống dẫn xăng dầu được nối liền từ miền Bắc vào đến chiến trường Đông Nam Bộ.
+
+Hội nghị Bộ Chính trị họp đợt 1 (từ ngày 30-9 đến ngày 8-10-1974) và đợt 2 (từ ngày 8-12-1974 đến ngày 7-1-1975) đã bàn về chủ trương giải phóng hoàn toàn miền Nam. Trong khi Bộ Chính trị đang họp thì quân ta giải phóng Phước Long (6-1-1975), cách Sài Gòn chỉ hơn 100 cây số mà quân ngụy không chiếm lại được, quân Mỹ không thể trở lại miền Nam. Sau này những ngày cuối tháng 4-1975, Tổng thống Mỹ Gerald R Ford đã từ chối việc viện trợ tiếp tục cho chính quyền Sài Gòn. Chiến thắng Phước Long có ý nghĩa như một đòn thăm dò chiến lược, tạo thêm cơ sở để Hội nghị Bộ Chính trị đi tới nhận định: Chưa bao giờ ta có điều kiện đầy đủ về quân sự, chính trị, có thời cơ chiến lược to lớn như hiện nay để hoàn thành cách mạng dân tộc dân chủ nhân dân ở miền Nam, tiến tới hòa bình thống nhất Tổ quốc.
+
+Bộ Chính trị đề ra quyết tâm chiến lược giải phóng miền Nam với kế hoạch hai năm 1975-1976 theo tinh thần là: năm 1975 tranh thủ bất ngờ tấn công lớn và rộng khắp, tạo điều kiện để năm 1976 tiến hành tổng công kích - tổng khởi nghĩa, giải phóng hoàn toàn miền Nam. Bộ Chính trị còn dự kiến một phương hướng hành động linh hoạt là nếu thời cơ đến, vào đầu hoặc cuối năm 1975 thì lập tức giải phóng miền Nam ngay trong năm
+1975. Bộ Chính trị Trung ương Đảng do Bí thư thứ nhất Lê Duẩn lãnh đạo và Quân ủy Trung ương, Bộ Tổng tư lệnh đứng đầu là Đại tướng Võ Nguyên Giáp đã có những quyết sách chiến lược kịp thời, đúng đắn.
+
+Chấp hành quyết định chiến lược nói trên, cuộc Tổng tiến công và nổi dậy mùa Xuân năm 1975 đã diễn ra trên toàn miền Nam, trong đó quyết định là các đòn tiến công chiến lược lớn. Cuộc tổng tiến công và nổi dậy mùa Xuân 1975 bắt đầu bằng Chiến dịch Tây Nguyên, mở tiến công vào thị xã Buôn Ma Thuột ngày 10-3-1975 đã giành được thắng lợi. Trước tình hình quân ta thắng lớn ở Tây Nguyên, cuộc họp Bộ Chính trị ngày 18-3-1975 đã quyết định: giải phóng miền Nam trong năm 1975.
+
+Sau khi làm chủ Buôn Ma Thuột và toàn bộ Tây Nguyên, tiêu diệt và làm tan rã toàn bộ lực lượng Quân đoàn II và hệ thống chính quyền Việt Nam Cộng hòa ở Quân khu II, quân ta nhanh chóng phát triển cuộc tiến công xuống các tỉnh ven biển miền Trung.
+
+Phối hợp với chiến trường Tây Nguyên, ngày 21-3-1975, chiến dịch tiến công giải phóng Huế bắt đầu. Ngày 26-3, thành phố Huế được giải phóng. Ngày 26-3, chiến

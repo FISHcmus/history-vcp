@@ -1,0 +1,15 @@
+# Trang 121
+
+giới còn gay go, quyết liệt”1.
+
+Ba đặc điểm chỉ ra, Việt Nam có đủ điều kiện đi lên và xây dựng thành công chủ nghĩa xã hội, nhưng đó là sự nghiệp khó khăn, phức tạp, lâu dài, đòi hỏi Đảng và nhân dân ta phải phát huy cao độ tính chủ động, tự giác, sáng tạo trong quá trình cách mạng. Trong ba đặc điểm trên, đặc điểm đầu tiên là lớn nhất, quy định nội dung, hình thức, bước đi của cách mạng xã hội chủ nghĩa ở nước ta.
+
+Đại hội xác định đường lối chung của cách mạng xã hội chủ nghĩa trong giai đoạn mới của nước ta là: “Nắm vững chuyên chính vô sản, phát huy quyền làm chủ tập thể của nhân dân lao động, tiến hành đồng thời ba cuộc cách mạng: cách mạng về quan hệ sản xuất, cách mạng khoa học-kỹ thuật, cách mạng tư tưởng và văn hoá, trong đó cách mạng khoa học-kỹ thuật là then chốt; đẩy mạnh công nghiệp hóa xã hội chủ nghĩa là nhiệm vụ trung tâm của cả thời kỳ quá độ lên chủ nghĩa xã hội; xây dựng chế độ làm chủ tập thể xã hội chủ nghĩa, xây dựng nền sản xuất lớn xã hội chủ nghĩa, xây dựng nền văn hoá mới, xây dựng con người mới xã hội chủ nghĩa; xóa bỏ chế độ người bóc lột người, xoá bỏ nghèo nàn và lạc hậu; không ngừng đề cao cảnh giác, thường xuyên củng cố quốc phòng, giữ gìn an ninh chính trị và trật tự xã hội; xây dựng thành công Tổ quốc Việt Nam hòa bình, độc lập, thống nhất và xã hội chủ nghĩa; góp phần tích cực vào cuộc đấu tranh của nhân dân thế giới vì hòa bình, độc lập dân tộc, dân chủ và chủ nghĩa xã hội”2. Trong đường lối chung thể hiện nhận thức mới của Đảng về chủ nghĩa xã hội ở nước ta gồm 4 đặc trưng cơ bản là xây dựng chế độ làm chủ tập thể xã hội chủ nghĩa, nền sản xuất lớn, nền văn hoá mới, con người mới xã hội chủ nghĩa; coi chuyên chính vô sản, phát huy quyền làm chủ tập thể của nhân dân lao động là công cụ để xây dựng chủ nghĩa xã hội.
+
+### Đại hội xác định đường lối xây dựng, phát triển kinh tế, trong đó nổi bật là:
+
+Đẩy mạnh công nghiệp hoá xã hội chủ nghĩa bằng ưu tiên phát triển công nghiệp nặng một cách hợp lý trên cơ sở phát triển nông nghiệp và công nghiệp nhẹ, xây dựng cơ cấu kinh tế công-nông nghiệp; kết hợp kinh tế trung ương với kinh tế địa phương, kết hợp phát triển lực lượng sản xuất; tăng cường quan hệ kinh tế với các nước xã hội chủ nghĩa anh em đồng thời phát triển quan hệ kinh tế với các nước khác.
+
+Phương hướng, nhiệm vụ của kế hoạch phát triển kinh tế và văn hoá (1976-1980) nhằm hai mục tiêu cơ bản và cấp bách là bảo đảm nhu cầu của đời sống nhân dân, tích luỹ để xây dựng cơ sở vật chất-kỹ thuật của chủ nghĩa xã hội; đẩy mạnh cách mạng tư tưởng và văn hoá, xây dựng và phát triển nền văn hoá mới; tăng cường Nhà nước xã hội chủ nghĩa, phát huy vai trò của các đoàn thể; coi trọng nhiệm vụ củng cố quốc phòng, an ninh chính trị và trật tự xã hội; coi trọng nhiệm vụ quốc tế và chính sách đối ngoại của Đảng,
+
+1 Đảng Cộng sản Việt Nam: Văn kiện Đảng Toàn tập, Nxb Chính trị quốc gia, Hà Nội, 2004, tập 37, trang 988. 2 Đảng Cộng sản Việt Nam: Văn kiện Đảng Toàn tập, Nxb Chính trị quốc gia, Hà Nội, 2004, tập 37, trang 998.

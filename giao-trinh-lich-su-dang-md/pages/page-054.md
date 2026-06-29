@@ -1,0 +1,13 @@
+# Trang 54
+
+Từ ngày 14 đến ngày 18-8-1945, tuy chưa nhận được lệnh tổng khởi nghĩa, nhưng do nắm vững tinh thần các nghị quyết, chỉ thị trước đó của Đảng, căn cứ vào tình hình thực tiễn, đảng bộ nhiều địa phương đã kịp thời, chủ động, lãnh đạo nhân dân nổi dậy khởi nghĩa. Bốn tỉnh giành chính quyền sớm nhất là Hải Dương, Bắc Giang, Hà Tĩnh, Quảng Nam.
+
+Từ ngày 14-8-1945 trở đi, các đơn vị Giải phóng quân lần lượt tiến công các đồn binh Nhật ở các tỉnh Cao Bằng, Bắc Cạn, Thái Nguyên, Tuyên Quang, Yên Bái v.v… hỗ trợ quần chúng nổi dậy giành chính quyền ở tỉnh lỵ. Ngày 16-8-1945, một đơn vị Giải phóng quân do Võ Nguyên Giáp chỉ huy từ Tân Trào tiến về giải phóng thị xã Thái Nguyên. Từ ngày 14 đến ngày 18-8, ở hầu hết các tỉnh miền Bắc, một số tỉnh miền Trung và miền Nam, quần chúng cách mạng nổi dậy giành chính quyền ở cấp xã và huyện.
+
+Tại Hà Nội, ngày 17-8, Tổng hội viên chức tổ chức một cuộc mít tinh ủng hộ chính phủ Trần Trọng Kim. Đảng bộ Hà Nội bí mật huy động quần chúng trong các tổ chức cứu quốc ở nội và ngoại thành biến cuộc mít tinh đó thành cuộc mít tinh ủng hộ Việt Minh. Các đội viên tuyên truyền xung phong bất ngờ giương cao cờ đỏ sao vàng, kêu gọi nhân dân tham gia khởi nghĩa. Hàng vạn quần chúng dự mít tinh nhiệt liệt hưởng ứng lời kêu gọi của Việt Minh. Lính bảo an, cảnh sát của chính quyền Nhật có nhiệm vụ bảo vệ cuộc mít tinh cũng ngả theo Việt Minh. Cuộc mít tinh biến thành một cuộc biểu tình tuần hành, có cờ đỏ sao vàng dẫn đầu, rầm rộ diễu qua các phố đông người, tiến đến trước phủ toàn quyền cũ, nơi tư lệnh quân Nhật đóng, rồi chia thành từng toán, đi cổ động chương trình Việt Minh khắp các phố.
+
+Sau cuộc biểu dương lực lượng, Thành ủy Hà Nội nhận định đã có đủ điều kiện để phát động tổng khởi nghĩa.
+
+Sáng ngày 19-8, Thủ đô Hà Nội tràn ngập cờ đỏ sao vàng. Quần chúng cách mạng xuống đường tập hợp thành đội ngũ, rầm rộ kéo đến quảng trường Nhà hát thành phố trong tiếng hát “Tiến quân ca” và cờ đỏ sao vàng để dự cuộc mít tinh lớn do Mặt trận Việt Minh tổ chức. Ủy ban quân sự cách mạng đọc lời hiệu triệu khởi nghĩa của Việt Minh. Cuộc mít tinh chuyển thành biểu tình vũ trang. Quần chúng cách mạng chia thành nhiều đoàn đi chiếm Phủ Khâm sai, Tòa Thị chính, Trại Bảo an binh, Sở Cảnh sát và các công sở của chính quyền thân Nhật. Trước khí thế và sức mạnh áp đảo của quần chúng, hơn một vạn quân Nhật ở Hà Nội không dám chống cự. Chính quyền về tay nhân dân.
+
+Thắng lợi của cuộc khởi nghĩa ở Hà Nội ảnh hưởng nhanh chóng đến nhiều tỉnh và thành phố khác, cổ vũ mạnh mẽ phong trào cả nước, làm cho chính quyền tay sai của Nhật ở nhiều nơi thêm hoảng hốt, tạo điều kiện thuận lợi lớn cho quá trình tổng khởi nghĩa.

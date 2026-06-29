@@ -1,0 +1,15 @@
+# Trang 169
+
+Hoàn thành phân giới cắm mốc trên biên giới đất liền với Trung Quốc1; bước đầu đàm phán phân định vùng biển ngoài cửa Vịnh Bắc Bộ với Trung Quốc. Phát triển quan hệ đặc biệt với Lào, tăng dày hệ thống mốc biên giới với Lào; hợp tác toàn diện và hoàn thành một bước phân giới cắm mốc trên đất liền với Campuchia. Ngoại giao văn hoá có nhiều khởi sắc, nhiều công trình văn hóa được công nhận là di sản văn hoá thế giới2. Công tác về người Việt Nam ở nước ngoài đạt kết quả tích cực; lượng kiều hồi gửi về nước tăng tới 8 tỷ USD năm 2010. Công tác nghiên cứu, dự báo chiến lược về đối ngoại; sự phối hợp đối ngoại của Đảng, ngoại giao Nhà nước và ngoại giao nhân dân về chính trị, kinh tế và văn hoá đối ngoại chưa đồng bộ, có mặt còn hạn chế.
+
+Đại hội đại biểu toàn quốc lần thứ XI của Đảng bổ sung, phát triển Cương 1991
+
+Đại hội XI của Đảng họp tại Hà Nội họp từ ngày 12 đến ngày 19-1-2011, trong bối cảnh tình hình thế giới tiếp tục diễn biến phức tạp. Hoà bình, hợp tác và phát triển vẫn là xu thế lớn, nhưng chiến tranh cục bộ, xung đột vũ trang, khủng bố, tranh chấp lãnh thổ diễn biến phức tạp. Thiên tai, dịch bệnh, khủng hoảng, suy thoái kinh tế toàn cầu, ô nhiễm môi trường, biến đổi khí hậu xảy ra nghiêm trọng trên toàn thế giới. Cả nước vừa kỷ niệm 1.000 năm Thăng Long-Hà Nội với những thành tựu quan trọng nhưng còn nhiều yếu kém cần được khắc phục. Các thế lực thù địch tiếp tục chống phá, kích động bạo loạn, đẩy mạnh hoạt động “diễn biến hoà bình”.
+
+Dự Đại hội có 1.377 đại biểu thay mặt cho 3,6 triệu đảng viên cả nước. Nội dung nổi bật của Đại hội XI là thông qua Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội (bổ sung, phát triển năm 2011); Chiến lược, phát triển kinh tế-xã hội 2011-2020. Đại hội đã bầu ra Ban chấp hành Trung ương gồm 60 ủy viên Trung ương chính thức, Bộ Chính trị gồm 14 người, đồng chí Nguyễn Phú Trọng được bầu làm Tổng Bí thư của Đảng. Đại hội XI thể hiện trí tuệ, ý chí, nguyện vọng của toàn Đảng, toàn dân ta, tiếp tục khẳng định, hoàn thiện và phát triển đường lối đổi mới trên nền tảng chủ nghĩa Mác-Lênin, tư tưởng Hồ Chí Minh.
+
+- Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội (bổ sung, phát triển năm 2011), gọi tắt là Cương lĩnh năm 2011 có kết cấu bốn phần cơ bản giữ như Cương lĩnh năm 1991 có bổ sung, phát triển nhận thức mới ở tiêu đề và nội dung từng phần.
+
+Quá trình cách mạng Việt Nam và những bài học kinh nghiệm. Cương lĩnh năm
+
+1 Hiệp ước về biên giới trên đất liền Việt Nam-Trung Quốc được ký kết năm 1999. Sau 8 năm thực hiện theo phương châm “dễ trước, khó sau”, đến ngày 31-12-2008 đã hoàn thành. Lần đầu tiên trong lịch sử, Việt Nam-Trung Quốc hoạch định đường biên giới trên đất liền rõ ràng và hiện đại, đặt nền tảng vững chắc cho việc xây dựng đường biên giới hòa bình, hữu nghị, ổn định lâu dài, hợp tác và phát triển giữa hai nước. 2 Kinh đô Huế, Thánh địa Mỹ Sơn, Hoàng thành Thăng Long, Vịnh Hạ Long, Cồng chiêng Tây Nguyên, nhã nhạc cung đình Huế, hát quan họ Bắc Ninh,...

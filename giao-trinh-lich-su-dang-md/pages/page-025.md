@@ -1,0 +1,13 @@
+# Trang 25
+
+Trụ sở đặt tại Quảng Châu.
+
+Hội đã xuất bản tờ báo Thanh niên (do Nguyễn Ái Quốc sáng lập và trực tiếp chỉ đạo), tuyên truyền tôn chỉ, mục đích của Hội, truyên truyền chủ nghĩa Mác-Lênin và phương hướng phát triển của cuộc vận động giải phóng dân tộc Việt Nam. Báo in bằng tiếng Việt và ra hằng tuần, mỗi số in khoảng 100 bản. Ngày 21-6-1925 ra số đầu tiên, đến tháng 4-1927, báo do Nguyễn Ái Quốc phụ trách và ra được 88 số. Sau khi Nguyễn Ái Quốc rời Quảng Châu (4-1927) đi Liên Xô, những đồng chí khác trong Tổng bộ vẫn tiếp tục việc xuất bản và hoạt động cho đến tháng 2-1930 với 202 số (từ số 89 trở đi, trụ sở báo chuyển về Thượng Hải). Một số lượng lớn báo Thanh niên được bí mật đưa về nước và tới các trung tâm phong trào yêu nước của người Việt Nam ở nước ngoài. Báo Thanh niên đánh dấu sự ra đời của báo chí cách mạng Việt Nam.
+
+Sau khi thành lập, Hội tổ chức các lớp huấn luyện chính trị do Nguyễn Ái Quốc trực tiếp phụ trách, phái người về nước vận động, lựa chọn và đưa một số thanh niên tích cực sang Quảng Châu để đào tạo, bồi dưỡng về lý luận chính trị. Từ giữa năm 1925 đến tháng 4-1927, Hội đã tổ chức được trên 10 lớp huấn luyện tại nhà số 13 và 13 B đường Văn Minh, Quảng Châu (nay là nhà số 248 và 250). Sau khi được đào tạo, các hội viên được cử về nước xây dựng và phát triển phong trào cách mạng theo khuynh hướng vô sản. Trong số học viên được đào tạo ở Quảng Châu, có nhiều đồng chí được cử đi học trường Đại học Cộng sản phương Đông (Liên Xô) và trường Quân chính Hoàng Phố (Trung Quốc).
+
+Sau sự biến chính trị ở Quảng Châu (4-1927), Nguyễn Ái Quốc trở lại Mátxcơva và sau đó được Quốc tế Cộng sản cử đi công tác ở nhiều nước Châu Âu. Năm 1928, Người trở về Châu Á và hoạt động ở Xiêm (tức Thái Lan).
+
+Các bài giảng của Nguyễn Ái Quốc trong các lớp đào tạo, bồi dưỡng cho những người Việt Nam yêu nước tại Quảng Châu, được Hội Liên hiệp các dân tộc bị áp bức ở Á Đông xuất bản thành cuốn Đường Cách mệnh. Đây là cuốn sách chính trị đầu tiên của cách mạng Việt Nam, trong đó tầm quan trọng của lý luận cách mạng được đặt ở vị trí hàng đầu đối với cuộc vận động cách mạng và đối với đảng cách mạng tiên phong. Đường Cách mệnh xác định rõ con đường, mục tiêu, lực lượng và phương pháp đấu tranh của cách mạng. Tác phẩm thể hiện tư tưởng nổi bật của lãnh tụ Nguyễn Ái Quốc dựa trên cơ sở vận dụng sáng tạo chủ nghĩa Mác-Lênin vào đặc điểm của Việt Nam. Những điều kiện về tư tưởng, lý luận, chính trị và tổ chức để thành lập Đảng đã được thể hiện rõ trong tác phẩm.
+
+Ở trong nước, từ đầu năm 1926, Hội Việt Nam Cách mạng thanh niên đã bắt đầu phát triển cơ sở ở trong nước, đến đầu năm 1927 các kỳ bộ được thành lập. Hội còn chú trọng xây dựng cơ sở trong Việt kiều ở Xiêm (Thái Lan). Hội Việt Nam Cách mạng thanh

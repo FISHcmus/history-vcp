@@ -1,0 +1,15 @@
+# Trang 186
+
+biến đổi khí hậu, tăng cường quản lý tài nguyên và bảo vệ môi trường từ nay đến năm 2000 và nhấn mạnh phải trên cơ sở phương thức quản lý tổng hợp và thống nhất, liên ngành, liên vùng; được đặt trong mối quan hệ toàn cầu; không chỉ là thách thức mà còn tạo cơ hội thúc đẩy chuyển đổi mô hình tăng trưởng theo hướng phát triển bền vững. Tài nguyên là tài sản quốc gia, là nguồn lực, nguồn vốn tự nhiên đặc biệt quan trọng để phát triển đất nước phải được đánh giá đầy đủ các giá trị, định giá, hạch toán trong nền kinh tế, được quản lý, bảo vệ chặt chẽ; khai thác, sử dụng tiết kiệm, có hiệu quả và bền vững, gắn với mục tiêu phát triển kinh tế-xã hội.
+
+Trên cơ sở phân tích bối cảnh hiện nay, dự báo xu hướng phát triển của tình hình quốc tế, khu vực và trong nước nhưng những năm tới; chỉ rõ thành tựu, hạn chế, nguyên nhân chủ quan của những hạn chế, thiếu sót trong 10 năm thực hiện thực hiện Nghị quyết Trung ương 8 khóa IX về Chiến lược bảo vệ Tổ quốc, Hội nghị Trung ương 8 khóa XI (10-2013) đã ra Nghị quyết “Chiến lược bảo vệ Tổ quốc trong tình hình mới” với những quan điểm mới: Giữ vững vai trò lãnh đạo của Đảng, kiên định mục tiêu độc lập dân tộc gắn với chủ nghĩa; kết hợp chặt chẽ hai nhiệm vụ chiến lược: xây dựng và bảo vệ Tổ quốc; xây dựng sức mạnh tổng hợp; phát huy nội lực kết hợp với ngoại lực. Kết hợp chặt chẽ giữa chiến lược và sách lược tạo sự đồng thuận cao của nhân dân ta ở trong nước và nước ngoài; tranh thủ sự đồng tình, ủng hộ cao nhất của dư luận quốc tế. Đặc biệt coi trọng mối quan hệ giữa yếu tố bên trong với bên ngoài, đoàn kết toàn dân tộc. Trên cơ sở
+
+## mục tiêu, quan điểm đó đó Trung ương đã nêu ra phương châm chỉ đạo và một số giải
+
+pháp chủ yêu mục tiêu chung, mục tiêu cụ thể, nhiệm vụ trọng tâm và các giải pháp để thực hiên Chiến lược bảo vệ Tổ quốc trong tình hình mới.
+
+Thực hiện đường lối đối ngoại đúng đắn của Đảng, trong thời gian qua, hoạt động đối ngoại và hội nhập quốc tế của Việt Nam đã đạt được nhiều kết quả quan trọng. Môi trường hòa bình thuận lợi cho phát triển, độc lập, chủ quyền, thống nhất và toàn vẹn lãnh thổ tiếp tục được giữ vững. Quan hệ đối ngoại được mở rộng và ngày càng đi vào chiều sâu. Quan hệ với các nước láng giềng và các nước trong ASEAN được củng cố. Đến năm 2015, nước Việt Nam đã thiết lập quan hệ đối tác chiến lược với 15 nước1; đối tác toàn diện với 10 nước; đối tác chiến lược lĩnh vực với Vương quốc Hà Lan.
+
+Ngoại giao kinh tế đã góp phần tích cực thúc đẩy quan hệ kinh tế-thương mại-đầu tư với các đối tác, thu hút các nguồn lực bên ngoài phục vụ phát triển kinh tế của đất nước. Đến năm 2012 có 36 nước công nhận quy chế kinh tế thị trường của Việt Nam. Nhóm các nhà tài trợ cho Việt Nam năm 2011 đã cam kết tài trợ 7,39 tỷ USD. Năm 2012, số lượng
+
+1 Đối tác chiến lược với 15 nước: Nga, Trung Quốc, Nhật Bản, Ấn Độ, Hàn Quốc, Tây Ban Nha, Anh, Đức. Italia, Inđônêxia, Thái Lan, Xingapo, Pháp, Malaixia, Philíppin. Đối tác toàn diện với 10 nước: Nam Phi, Chilê, Brãin, Venêxuêla, Ôxtrâylia, Niu Dilân, Áchentina, Ucraina, Mỹ, Đan Mạch.

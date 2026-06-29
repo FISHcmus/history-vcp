@@ -1,0 +1,13 @@
+# Trang 103
+
+cả nước.
+
+Về mối quan hệ và nhiệm vụ cách mạng của hai miền: Trong cuộc chiến tranh chống Mỹ của nhân dân cả nước, miền Nam là tiền tuyến lớn, miền Bắc là hậu phương lớn. Phải nắm vững mối quan hệ giữa nhiệm vụ bảo vệ miền Bắc và giải phóng miền Nam. Bảo vệ miền Bắc là nhiệm vụ của cả nước, vì miền Bắc xã hội chủ nghĩa là thành quả chung rất to lớn của nhân dân cả nước ta, là hậu phương vững chắc trong cuộc chiến tranh chống Mỹ. Phải đánh bại cuộc chiến tranh phá hoại của đế quốc Mỹ ở miền Bắc và ra sức tăng cường lực lượng miền Bắc về mọi mặt, nhất là về kinh tế và quốc phòng, nhằm đảm bảo chi viện đắc lực cho miền Nam, đồng thời, vừa tiếp tục xây dựng chủ nghĩa xã hội nhằm phát huy vai trò đắc lực của hậu phương lớn đối với tiền tuyến lớn. Hai nhiệm vụ trên đây không tách rời nhau, mà mật thiết gắn bó nhau. Đế quốc Mỹ xâm lược Việt Nam, thì bất kỳ chúng đặt chân ở đâu trên đất nước Việt Nam, mọi người Việt Nam đều có nghĩa vụ tiêu diệt chúng. Khẩu hiệu chung của nhân dân cả nước lúc này là “Tất cả để đánh thắng giặc Mỹ xâm lược”.
+
+Nghị quyết Trung ương lần thứ 11 và lần thứ 12 năm 1965 với nội dung như trên thể hiện tư tưởng nắm vững, giương cao hai ngọn cờ độc lập dân tộc và chủ nghĩa xã hội, tiếp tục tiến hành đồng thời hai chiến lược cách mạng của Đảng và quyết tâm đánh thắng giặc Mỹ xâm lược, giải phóng miền Nam, thống nhất Tổ quốc của dân tộc ta. Đó là đường lối chiến tranh nhân dân, toàn dân, toàn diện, lâu dài, dựa vào sức mình là chính trong hoàn cảnh mới, cơ sở để Đảng lãnh đạo đưa cuộc kháng chiến chống Mỹ, cứu nước đi tới thắng lợi vẻ va
+
+Xây dựng hậu phương, chống chiến tranh phá hoại của đế quốc Mỹ ở miền Bắc; giữ vững thế chiến lược tiến công, đánh bại chiến lược Chiến tranh cục bộ của đế quốc Mỹ 1965-1968
+
+Ở miền Bắc: Từ ngày 5-8-1964, Mỹ dựng lên “sự kiện vịnh Bắc Bộ” nhằm lấy cớ dùng không quân và hải quân đánh phá miền Bắc Việt Nam, mở đầu cuộc chiến tranh phá hoại (The War Destruction) của đế quốc Mỹ. Với ý đồ của Tổng thống Mỹ Jonhson đưa miền Bắc trở về thời kỳ đồ đá; phá hoại công cuộc xây dựng chủ nghĩa xã hội ở miền Bắc; ngăn chặn sự chi viện của miền Bắc đối với miền Nam; đè bẹp ý chí quyết tâm chống Mỹ, cứu nước của cả dân tộc Việt Nam, buộc chúng ta phải kết thúc chiến tranh theo điều kiện do Mỹ đặt ra.
+
+Trên thực tế, đế quốc Mỹ đã huy động lực lượng lớn không quân và hải quân, trút hàng triệu tấn bom đạn, tàn phá, hủy hoại nhiều thành phố, thị xã, thị trấn, xóm làng, nhiều công trình công nghiệp, giao thông, thủy lợi, nhiều bệnh viện, trường học, nhà ở, giết hại nhiều dân thường, gây nên những tội ác tày trời với nhân dân ta.
